@@ -1,0 +1,294 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cyrafiem's Commission</title>
+
+<style>
+* {
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: Georgia, serif;
+  background: #eafaff;
+  color: #477f98;
+}
+
+header {
+  text-align: center;
+  padding: 75px 20px 65px;
+  background: linear-gradient(180deg, #bcecff, #eafaff);
+}
+
+header h1 {
+  font-size: 38px;
+  color: #318eb5;
+  margin-bottom: 10px;
+}
+
+header p {
+  letter-spacing: 2px;
+  font-size: 13px;
+}
+
+nav {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: #d5f3ff;
+  padding: 14px 8px;
+  text-align: center;
+  box-shadow: 0 3px 12px #b9e8f2;
+}
+
+nav a {
+  color: #397f99;
+  text-decoration: none;
+  font-size: 12px;
+  margin: 5px 8px;
+  display: inline-block;
+}
+
+section {
+  max-width: 750px;
+  margin: 35px auto;
+  padding: 25px 18px;
+}
+
+h2 {
+  color: #3199bd;
+  text-align: center;
+  font-size: 25px;
+}
+
+.subtitle {
+  text-align: center;
+  font-size: 13px;
+  color: #85b9cc;
+  margin-bottom: 25px;
+}
+
+.card {
+  background: white;
+  border: 1px solid #c8edf7;
+  border-radius: 18px;
+  padding: 22px;
+  margin: 15px 0;
+  box-shadow: 0 5px 15px #ccecf3;
+}
+
+.card h3 {
+  color: #3199bd;
+  margin-top: 0;
+}
+
+.price {
+  font-size: 27px;
+  color: #278db4;
+  font-weight: bold;
+}
+
+ul {
+  padding-left: 20px;
+  line-height: 1.9;
+}
+
+.tag {
+  color: #76b6cc;
+  font-size: 12px;
+  letter-spacing: 2px;
+}
+
+.button {
+  display: inline-block;
+  background: #8ed8ef;
+  color: white;
+  text-decoration: none;
+  padding: 12px 24px;
+  border-radius: 25px;
+  margin-top: 10px;
+}
+
+footer {
+  text-align: center;
+  padding: 35px 15px;
+  background: #d5f3ff;
+  color: #629bb2;
+  font-size: 12px;
+}
+
+.divider {
+  text-align: center;
+  color: #8bcde1;
+  letter-spacing: 8px;
+}
+</style>
+</head>
+
+<body>
+
+<header id="home">
+  <p>☁ WELCOME TO MY LITTLE CORNER ☁</p>
+  <h1>Cyrafiem's Commission</h1>
+  <p>ARTWORK • MINECRAFT SKINS</p>
+  <p>♡ Thank you for visiting! ♡</p>
+</header>
+
+<nav>
+  <a href="#art">ART</a>
+  <a href="#skin">SKINS</a>
+  <a href="#rules">RULES</a>
+  <a href="#payment">PAYMENT</a>
+  <a href="#order">ORDER</a>
+</nav>
+
+<section id="art">
+  <h2>✦ Art Commission ✦</h2>
+  <p class="subtitle">Choose your favorite commission package!</p>
+
+  <div class="card">
+    <span class="tag">01 — NORMAL</span>
+    <h3>Normal Package</h3>
+    <p class="price">90K</p>
+    <ul>
+      <li>1 Artwork</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <span class="tag">02 — SUPER</span>
+    <h3>Super Package</h3>
+    <p class="price">130K</p>
+    <ul>
+      <li>1 Artwork</li>
+      <li>Chibi or Sticker</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <span class="tag">03 — ULTRA</span>
+    <h3>Ultra Package</h3>
+    <p class="price">150K</p>
+    <ul>
+      <li>1 Artwork</li>
+      <li>Free Chibi</li>
+      <li>Free Cute Sticker</li>
+    </ul>
+  </div>
+</section>
+
+<div class="divider">✦ ✧ ☁ ✧ ✦</div>
+
+<section id="skin">
+  <h2>✦ Minecraft Skin Commission ✦</h2>
+  <p class="subtitle">Custom skins made with love!</p>
+
+  <div class="card">
+    <span class="tag">01 — NORMAL</span>
+    <h3>Normal Package</h3>
+    <p class="price">300 Robux</p>
+  </div>
+
+  <div class="card">
+    <span class="tag">02 — SUPER</span>
+    <h3>Super Package</h3>
+    <p class="price">500 Robux</p>
+  </div>
+
+  <div class="card">
+    <span class="tag">03 — ULTRA</span>
+    <h3>Ultra Package</h3>
+    <p class="price">700 Robux</p>
+  </div>
+</section>
+
+<div class="divider">✦ ✧ ☁ ✧ ✦</div>
+
+<section id="rules">
+  <h2>✦ Commission Rules ✦</h2>
+  <p class="subtitle">Please read before placing an order!</p>
+
+  <div class="card">
+    <h3>♡ What I Can Do</h3>
+    <ul>
+      <li>Original characters (OCs)</li>
+      <li>Fanart</li>
+      <li>Simple backgrounds</li>
+      <li>Custom Minecraft skin designs</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h3>♡ What I Can't Do</h3>
+    <ul>
+      <li>NSFW or explicit content</li>
+      <li>Hateful or offensive content</li>
+      <li>Requests outside my abilities</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h3>♡ Important Notes</h3>
+    <ul>
+      <li>Please be respectful during the commission process.</li>
+      <li>Provide clear references for your request.</li>
+      <li>Wait for confirmation before making payment.</li>
+    </ul>
+  </div>
+</section>
+
+<div class="divider">✦ ✧ ☁ ✧ ✦</div>
+
+<section id="payment">
+  <h2>✦ Payment Methods ✦</h2>
+  <p class="subtitle">Available payment methods for both commissions.</p>
+
+  <div class="card">
+    <h3>♡ DANA</h3>
+    <p>Available for Art and Minecraft Skin Commissions.</p>
+  </div>
+
+  <div class="card">
+    <h3>♡ Robux</h3>
+    <p>Available for Art and Minecraft Skin Commissions.</p>
+  </div>
+
+  <p class="subtitle">Payment details will be provided privately after order confirmation. Never share your password or account credentials.</p>
+</section>
+
+<div class="divider">✦ ✧ ☁ ✧ ✦</div>
+
+<section id="order">
+  <h2>✦ How to Order ✦</h2>
+  <p class="subtitle">Want to commission me? Here's how!</p>
+
+  <div class="card">
+    <ol>
+      <li>Choose your commission type.</li>
+      <li>Choose your package.</li>
+      <li>Prepare your references.</li>
+      <li>Contact me to discuss your request.</li>
+      <li>Wait for order confirmation.</li>
+    </ol>
+    <p style="text-align:center;">♡ Thank you for supporting my work! ♡</p>
+  </div>
+
+  <div class="card" style="text-align:center;">
+    <h3>Contact</h3>
+    <p>Contact information coming soon!</p>
+  </div>
+</section>
+
+<footer>
+  <p>Made with ♡ by Cyrafiem</p>
+  <p>☁ Thank you for visiting my page ☁</p>
+  <a href="#home" style="color:#397f99;">Back to top ↑</a>
+</footer>
+
+</body>
+</html>
